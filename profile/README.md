@@ -11,8 +11,8 @@
 <table align="center">
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/WhaleMind-Fusion-AI/whalex"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/whalex-prime-logo.gif" alt="WhaleX Prime" width="90" /></a><br/>
-<a href="https://github.com/WhaleMind-Fusion-AI/whalex"><b>WhaleX Prime</b></a><br/>
+<a href="https://github.com/WhaleMind-Fusion-AI/WhaleX-Prime"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/whalex-prime-logo.gif" alt="WhaleX Prime" width="90" /></a><br/>
+<a href="https://github.com/WhaleMind-Fusion-AI/WhaleX-Prime"><b>WhaleX Prime</b></a><br/>
 <sub>AI Trading Intelligence</sub>
 </td>
 <td align="center" width="33%">
@@ -102,7 +102,7 @@ A smart trading platform that unites centralized and decentralized exchanges, wa
 - Smart-money flow, predictions &amp; pro desk
 
 <p align="center">
-  <a href="https://github.com/WhaleMind-Fusion-AI/whalex"><img src="https://img.shields.io/badge/Explore-WhaleX_Prime-0B132B?style=for-the-badge&logo=github&logoColor=white" alt="WhaleX Prime" /></a>
+  <a href="https://github.com/WhaleMind-Fusion-AI/WhaleX-Prime"><img src="https://img.shields.io/badge/Explore-WhaleX_Prime-0B132B?style=for-the-badge&logo=github&logoColor=white" alt="WhaleX Prime" /></a>
 </p>
 
 </td>
