@@ -1,10 +1,32 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,45:1C2541,100:3A506B&height=240&section=header&text=WhaleMind%20Fusion%20AI&fontSize=52&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&animation=fadeIn&desc=Fusing%20AI%20into%20everything%20we%20build&descSize=20&descAlign=50&descAlignY=56" alt="WhaleMind Fusion AI" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,45:1C2541,100:3A506B&height=170&section=header&text=WhaleMind%20Fusion%20AI&fontSize=52&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&animation=fadeIn&desc=Fusing%20AI%20into%20everything%20we%20build&descSize=20&descAlign=50&descAlignY=56" alt="WhaleMind Fusion AI" width="100%" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2800&pause=900&color=5BC0EB&center=true&vCenter=true&width=760&lines=AI+fused+into+every+industry.;CeFi+%2B+DeFi+%E2%80%94+one+unified+experience.;Platforms%2C+wallets+and+apps+%E2%80%94+in+one+place.;From+idea+to+production." alt="WhaleMind Fusion AI" />
 </p>
+
+<p align="center"><b>Our platforms</b></p>
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<a href="https://github.com/WhaleMind-Fusion-AI/whalex"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/whalex-prime-logo.gif" alt="WhaleX Prime" width="90" /></a><br/>
+<a href="https://github.com/WhaleMind-Fusion-AI/whalex"><b>WhaleX Prime</b></a><br/>
+<sub>AI Trading Intelligence</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://github.com/WhaleMind-Fusion-AI/nuvex"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/nuvex-logo.png" alt="Nuvex" width="90" /></a><br/>
+<a href="https://github.com/WhaleMind-Fusion-AI/nuvex"><b>Nuvex</b></a><br/>
+<sub>Creator &amp; Business Platform</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://github.com/WhaleMind-Fusion-AI/nourai"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/nourai-logo.jpg" alt="NOURAI" width="90" /></a><br/>
+<a href="https://github.com/WhaleMind-Fusion-AI/nourai"><b>NOURAI</b></a><br/>
+<sub>Autonomous Commerce</sub>
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Native-5BC0EB?style=for-the-badge" alt="AI Native" />
@@ -60,13 +82,15 @@
 
 ---
 
-## 🌐 Our platforms
+## 🌐 Platform highlights
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-<h3 align="center">🐋 WhaleX Prime</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/whalex-prime-logo.gif" alt="WhaleX Prime logo" width="110" /></p>
+
+<h3 align="center">WhaleX Prime</h3>
 <p align="center"><b>AI Trading Intelligence</b></p>
 
 A smart trading platform that unites centralized and decentralized exchanges, wallets and automated bot trading — powered by AI.
