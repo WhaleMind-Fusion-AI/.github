@@ -102,7 +102,9 @@ Build websites, stores, trading platforms and trading bots — and own an advanc
 </td>
 <td width="33%" valign="top">
 
-<h3 align="center">🛍️ NOURAI</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/nourai-logo.jpg" alt="NOURAI logo" width="110" /></p>
+
+<h3 align="center">NOURAI</h3>
 <p align="center"><b>Fully Autonomous Commerce</b></p>
 
 A world-class smart store that runs entirely on its own — from A to Z, with zero human intervention.
