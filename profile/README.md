@@ -73,7 +73,7 @@ A smart trading platform that unites centralized and decentralized exchanges, wa
 
 - CeFi + DeFi in one platform
 - Automated bots &amp; Smart Wallet
-- WhaleX Map — whale &amp; hidden-team detection
+- WhaleX Prime Map — whale &amp; hidden-team detection
 - AI market-manipulation detection
 - Smart-money flow, predictions &amp; pro desk
 
