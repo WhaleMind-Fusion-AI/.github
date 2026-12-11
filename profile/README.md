@@ -84,7 +84,9 @@ A smart trading platform that unites centralized and decentralized exchanges, wa
 </td>
 <td width="33%" valign="top">
 
-<h3 align="center">✨ Nuvex</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/nuvex-logo.png" alt="Nuvex logo" width="110" /></p>
+
+<h3 align="center">Nuvex</h3>
 <p align="center"><b>All-in-One Creator &amp; Business Platform</b></p>
 
 Build websites, stores, trading platforms and trading bots — and own an advanced personal profile on your own link.
