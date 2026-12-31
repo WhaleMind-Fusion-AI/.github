@@ -26,6 +26,13 @@
 <sub>Autonomous Commerce</sub>
 </td>
 </tr>
+<tr>
+<td align="center" colspan="3">
+<a href="https://github.com/WhaleMind-Fusion-AI/majlis"><img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/majlis-logo.png" alt="Majlis" width="90" /></a><br/>
+<a href="https://github.com/WhaleMind-Fusion-AI/majlis"><b>Majlis</b></a><br/>
+<sub>Live Arabic Social Majlis</sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
